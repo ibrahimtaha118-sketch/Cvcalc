@@ -50,4 +50,3 @@ jobs:
           name: Biomedical-CV-Calculator-APK
           path: source/**/build/outputs/apk/debug/*.apk
           if-no-files-found: error
-
